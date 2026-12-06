@@ -1,0 +1,1553 @@
+TRƯỜNG ĐẠI HỌC THÁI BÌNH
+KHOA CÔNG NGHỆ VÀ KỸ THUẬT
+NGÂN HÀNG CÂU HỎI TRẮC NGHIỆM
+HỌC PHẦN: MẠNG KHÔNG DÂY
+Phạm vi: Từ Chương 1 đến Chương 7
+Tài liệu căn cứ: Tập bài giảng Mạng không dây (2023); mẫu Ngân hàng 300 câu trắc nghiệm
+C1–C7
+Số lượng câu hỏi: 200 câu
+Hình thức: Trắc nghiệm khách quan 4 phương án A, B, C, D – chọn đáp án đúng nhất
+Thang đo độ khó: Bloom 4 bậc: Nhận biết 40% – Thông hiểu 30% – Vận dụng 20% – Vận
+dụng cao 10%
+Quy ước: Câu hỏi được tách riêng theo từng bậc; đáp án đúng được gạch chân; mỗi câu có
+dòng ghi chú giải thích và mục tham chiếu; bảng tổng hợp đáp án ở cuối tài liệu
+Phân bố câu hỏi theo bậc Bloom và theo chương
+Thông Vận dụng
+TT Chương Nhận biết Vận dụng Cộng
+hiểu cao
+Chương 1. Tổng quan về mạng không
+1 8 6 4 2 20
+dây và di động
+Chương 2. Nguyên lý tầng vật lý
+2 13 10 6 3 32
+trong thông tin vô tuyến
+Chương 3. WiFi và mạng cục bộ
+3 12 9 6 3 30
+không dây (WLAN)
+Chương 4. Kiến trúc và công nghệ
+4 15 11 8 4 38
+mạng di động tế bào (2G–5G)
+Chương 5. Internet vạn vật và các
+5 11 9 5 3 28
+công nghệ kết nối
+Chương 6. An ninh trong mạng không
+6 12 9 6 3 30
+dây và di động
+Chương 7. Các hướng phát triển mới
+7 9 6 5 2 22
+của mạng không dây
+Tổng cộng 80 60 40 20 200
+Tỉ lệ 40% 30% 20% 10% 100%
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 1
+
+===PAGE===
+
+PHẦN I. MỨC 1 – NHẬN BIẾT
+GHI CHÚ BẬC BLOOM – NHẬN BIẾT (40%, 80 câu)
+Người học nhớ lại, nhận ra thuật ngữ, khái niệm, tên chuẩn, thông số, con số hoặc sự kiện được nêu trực
+tiếp trong tập bài giảng.
+Từ khóa: nêu, gọi tên, nhận biết, là viết tắt của, thuộc nhóm nào.
+Chương 1. Tổng quan về mạng không dây và di động
+Câu 1. Nhà vật lý người Scotland đặt nền móng lý thuyết cho truyền thông không dây thông qua hệ
+phương trình điện từ (khoảng năm 1865) là:
+A. Heinrich Hertz
+B. Guglielmo Marconi
+C. James Clerk Maxwell
+D. Alexander Graham Bell
+Đáp án: C. Ghi chú: Mục 1.1.1. Maxwell tiên đoán sóng điện từ; Hertz kiểm chứng thực nghiệm; Marconi
+ứng dụng thực tiễn.
+Câu 2. Mạng di động thế hệ thứ nhất (1G) truyền tín hiệu thoại theo phương thức nào?
+A. Số (digital) và đa truy nhập TDMA
+B. Số (digital) và đa truy nhập CDMA
+C. Gói IP và đa truy nhập OFDMA
+D. Tương tự (analog FM) và đa truy nhập FDMA
+Đáp án: D. Ghi chú: Mục 1.1.2. 1G (AMPS, NTT) dùng analog FM + FDMA.
+Câu 3. Chuẩn GSM (2G) được thương mại hóa lần đầu tại châu Âu (Phần Lan) vào năm:
+A. 1979
+B. 2001
+C. 2009
+D. 1991
+Đáp án: D. Ghi chú: Mục 1.1.2. GSM thương mại hóa năm 1991, đánh dấu bước chuyển sang truyền dẫn
+số.
+Câu 4. Kỹ thuật đa truy nhập được mạng 3G UMTS áp dụng là:
+A. FDMA
+B. WCDMA
+C. TDMA
+D. OFDMA
+Đáp án: B. Ghi chú: Mục 1.1.2. UMTS dùng đa truy nhập phân chia theo mã băng rộng (WCDMA).
+Câu 5. Công nghệ LTE (4G) được các nhà mạng bắt đầu thương mại hóa từ năm:
+A. 2009
+B. 1991
+C. 2001
+D. 2019
+Đáp án: A. Ghi chú: Mục 1.1.2. LTE từ 2009, mạng lõi toàn IP, OFDM ở đường xuống.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 2
+
+===PAGE===
+
+Câu 6. Nhóm mạng không dây có phạm vi phủ sóng chỉ vài mét, đại diện tiêu biểu là Bluetooth và
+ZigBee, được gọi là:
+A. WLAN
+B. WMAN
+C. WWAN
+D. WPAN
+Đáp án: D. Ghi chú: Mục 1.2. WPAN – mạng cá nhân không dây, chuẩn hóa chủ yếu trong họ IEEE
+802.15.
+Câu 7. Công nghệ Wi-Fi theo họ chuẩn IEEE 802.11 thuộc nhóm mạng không dây nào?
+A. WLAN
+B. WPAN
+C. WWAN
+D. WRAN
+Đáp án: A. Ghi chú: Mục 1.2. WLAN có phạm vi từ vài chục đến vài trăm mét.
+Câu 8. Ba nhóm kịch bản sử dụng chính của mạng 5G là:
+A. eMBB, URLLC, mMTC
+B. eMBB, WPAN, SMS
+C. URLLC, VoLTE, mMTC
+D. GPRS, EDGE, HSPA
+Đáp án: A. Ghi chú: Mục 1.1.2. Băng rộng di động tăng cường, độ trễ cực thấp – tin cậy cực cao, kết nối
+số lượng lớn.
+Chương 2. Nguyên lý tầng vật lý trong thông tin vô tuyến
+Câu 9. Ba đại lượng cơ bản đặc trưng cho một sóng điện từ hình sin là:
+A. Biên độ, công suất, trở kháng
+B. Biên độ, tần số, pha
+C. Tần số, băng thông, độ lợi
+D. Pha, độ trễ, bước sóng
+Đáp án: B. Ghi chú: Mục 2.1.1.
+Câu 10. Đại lượng phản ánh cường độ của tín hiệu là:
+A. Biên độ
+B. Tần số
+C. Pha
+D. Bước sóng
+Đáp án: A. Ghi chú: Mục 2.1.1.
+Câu 11. Khi công suất tham chiếu P₀ = 1 W thì đơn vị công suất theo thang decibel được ký hiệu là:
+A. dBm
+B. dBi
+C. dBc
+D. dBW
+Đáp án: D. Ghi chú: Mục 2.1.2. P₀ = 1 mW cho dBm; P₀ = 1 W cho dBW.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 3
+
+===PAGE===
+
+Câu 12. Điều chế dịch tần số (FSK) mã hóa thông tin vào tham số nào của sóng mang?
+A. Biên độ
+B. Pha
+C. Tần số
+D. Công suất phát
+Đáp án: C. Ghi chú: Mục 2.1.3. ASK – biên độ; FSK – tần số; PSK – pha.
+Câu 13. QAM là viết tắt của:
+A. Quantized Analog Modulation
+B. Quadrature Access Multiplexing
+C. Quadrature Amplitude Modulation
+D. Quasi-Amplitude Mapping
+Đáp án: C. Ghi chú: Mục 2.1.3.
+Câu 14. Định lý Shannon–Hartley cho biết đại lượng nào của kênh truyền?
+A. Dung lượng kênh tối đa về mặt lý thuyết
+B. Suy hao đường truyền trung bình
+C. Độ trải trễ đa đường
+D. Độ dịch tần Doppler
+Đáp án: A. Ghi chú: Mục 2.1.4. C = B·log₂(1 + SNR).
+Câu 15. Trong CDMA, mỗi người dùng được gán:
+A. Một dải tần số con riêng
+B. Một mã trải phổ (spreading code) riêng
+C. Một khe thời gian riêng
+D. Một anten riêng
+Đáp án: B. Ghi chú: Mục 2.1.5.
+Câu 16. FDD là viết tắt của phương thức song công nào?
+A. Fast Digital Delivery
+B. Frequency Division Duplex
+C. Fading Distribution Diversity
+D. Frame Delay Detection
+Đáp án: B. Ghi chú: Mục 2.1.6.
+Câu 17. Mô hình Hata được xây dựng cho khoảng cách giữa trạm gốc và máy di động trong
+khoảng:
+A. 10 đến 100 m
+B. 100 đến 500 m
+C. 1 đến 20 km
+D. 50 đến 200 km
+Đáp án: C. Ghi chú: Mục 2.3.1. Dải tần 150–1500 MHz, anten trạm gốc 30–200 m.
+Câu 18. Công thức Friis tính suy hao không gian tự do (dB) có hằng số cố định bằng:
+A. 20,00
+B. 32,44
+C. 69,55
+D. 46,30
+Đáp án: B. Ghi chú: Mục 2.2.2. L = 32,44 + 20·log₁₀(d_km) + 20·log₁₀(f_MHz).
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 4
+
+===PAGE===
+
+Câu 19. Fading nhanh (fading diện hẹp) xảy ra trên quy mô không gian cỡ:
+A. Nửa bước sóng
+B. Hàng chục đến hàng trăm mét
+C. Vài km
+D. Toàn bộ vùng phủ của ô
+Đáp án: A. Ghi chú: Mục 2.4.
+Câu 20. Kỹ thuật MIMO sử dụng:
+A. Một anten phát và nhiều anten thu
+B. Nhiều sóng mang trên một anten
+C. Nhiều mã trải phổ trên một sóng mang
+D. Nhiều anten phát và nhiều anten thu đồng thời
+Đáp án: D. Ghi chú: Mục 2.5.
+Câu 21. Mô hình ITU-R P.1238 được khuyến nghị cho môi trường:
+A. Trong nhà
+B. Ngoài trời vùng nông thôn rộng
+C. Thông tin vệ tinh
+D. Truyền sóng dưới nước
+Đáp án: A. Ghi chú: Mục 2.3.3. P.1411 dùng cho ngoài trời tầm ngắn khu đô thị.
+Chương 3. WiFi và mạng cục bộ không dây (WLAN)
+Câu 22. Đặc tả gốc IEEE 802.11 được công bố lần đầu vào năm:
+A. 1997
+B. 1991
+C. 2003
+D. 2009
+Đáp án: A. Ghi chú: Mục 3.1.1.
+Câu 23. Trong họ chuẩn IEEE 802, chuẩn 802.15 quy định công nghệ:
+A. Ethernet hữu tuyến
+B. Mạng cá nhân không dây
+C. Mạng cục bộ không dây
+D. Mạng đô thị không dây
+Đáp án: B. Ghi chú: Mục 3.1.1. 802.3 là Ethernet; 802.11 là WLAN.
+Câu 24. STA trong kiến trúc WLAN là viết tắt của:
+A. Standard Access
+B. Spread-Time Antenna
+C. Secure Terminal Adapter
+D. Station (trạm)
+Đáp án: D. Ghi chú: Mục 3.1.2.
+Câu 25. Hệ thống phân phối (DS) kết nối các AP trong thực tế thường là:
+A. Liên kết vệ tinh
+B. Mạng Bluetooth
+C. Mạng Ethernet hữu tuyến
+D. Mạng LoRaWAN
+Đáp án: C. Ghi chú: Mục 3.1.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 5
+
+===PAGE===
+
+Câu 26. Băng tần ISM 2,4 GHz dùng cho Wi-Fi nằm trong khoảng:
+A. Khoảng 2,400–2,4835 GHz
+B. Khoảng 470–790 MHz
+C. Khoảng 24–28 GHz
+D. Khoảng 57–66 GHz
+Đáp án: A. Ghi chú: Mục 3.1.2.
+Câu 27. CSMA/CA là viết tắt của:
+A. Code Sense Multiple Access with Channel Allocation
+B. Carrier Sense Multiple Access with Collision Avoidance
+C. Carrier Spread Medium Access with Collision Alert
+D. Channel Sharing Multiple Access with Carrier Assignment
+Đáp án: B. Ghi chú: Mục 3.1.3.
+Câu 28. Trong thủ tục bắt tay bốn bước, bản tin CTS có nghĩa là:
+A. Connection To Station
+B. Carrier Time Slot
+C. Channel Transmission Status
+D. Clear To Send (được phép gửi)
+Đáp án: D. Ghi chú: Mục 3.1.3.
+Câu 29. Wi-Fi Alliance gọi chuẩn IEEE 802.11ac là:
+A. Wi-Fi 4
+B. Wi-Fi 6
+C. Wi-Fi 7
+D. Wi-Fi 5
+Đáp án: D. Ghi chú: Mục 3.3.1.
+Câu 30. Tên thương mại Wi-Fi 6 tương ứng với chuẩn IEEE:
+A. 802.11ax
+B. 802.11n
+C. 802.11ac
+D. 802.11be
+Đáp án: A. Ghi chú: Mục 3.3.2.
+Câu 31. MLO trong Wi-Fi 7 là viết tắt của:
+A. Multi-Layer Optimization
+B. Mobile Low-power Operation
+C. Multi-Link Operation
+D. Maximum Load Offloading
+Đáp án: C. Ghi chú: Mục 3.3.2.
+Câu 32. Chuẩn WiGig (802.11ad/ay) hoạt động quanh dải tần:
+A. 60 GHz
+B. 2,4 GHz
+C. 5 GHz
+D. 900 MHz
+Đáp án: A. Ghi chú: Mục 3.4.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 6
+
+===PAGE===
+
+Câu 33. Chuẩn Wi-Fi chuyên biệt có tên HaLow là:
+A. IEEE 802.11af
+B. IEEE 802.11ah
+C. IEEE 802.11ad
+D. IEEE 802.11ay
+Đáp án: B. Ghi chú: Mục 3.4.1.
+Chương 4. Kiến trúc và công nghệ mạng di động tế bào (2G–5G)
+Câu 34. Thứ tự các loại ô mạng từ phạm vi phủ sóng lớn đến nhỏ là:
+A. Femto, Pico, Micro, Macro
+B. Macro, Micro, Pico, Femto
+C. Micro, Macro, Femto, Pico
+D. Pico, Femto, Macro, Micro
+Đáp án: B. Ghi chú: Mục 4.1.1.
+Câu 35. Hệ số tái sử dụng tần số trong mạng tế bào thường được ký hiệu là:
+A. N
+B. R
+C. Q
+D. K
+Đáp án: A. Ghi chú: Mục 4.1.1. N là số ô trong một cụm (cluster).
+Câu 36. NSS trong kiến trúc GSM là phân hệ:
+A. Trạm gốc vô tuyến
+B. Khai thác và bảo dưỡng
+C. Giao diện người dùng
+D. Chuyển mạch mạng (Network and Switching Subsystem)
+Đáp án: D. Ghi chú: Mục 4.2.1.
+Câu 37. BTS trong mạng GSM là:
+A. Bộ điều khiển trạm gốc
+B. Trung tâm chuyển mạch
+C. Bộ ghi định vị thường trú
+D. Trạm thu phát gốc
+Đáp án: D. Ghi chú: Mục 4.2.1.
+Câu 38. Giao diện vô tuyến giữa thiết bị di động MS và BTS trong GSM là:
+A. Um
+B. X2
+C. S1
+D. A-bis
+Đáp án: A. Ghi chú: Mục 4.2.2.
+Câu 39. CN trong kiến trúc UMTS là viết tắt của:
+A. Cell Node
+B. Core Network (mạng lõi)
+C. Carrier Network
+D. Control Node
+Đáp án: B. Ghi chú: Mục 4.3.1. UTRAN là mạng truy nhập vô tuyến.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 7
+
+===PAGE===
+
+Câu 40. OVSF trong UMTS là viết tắt của:
+A. Optimal Vector Signal Filter
+B. Open Voice Streaming Format
+C. Orthogonal Variable Spreading Factor
+D. Overlapped Variable Subcarrier Frame
+Đáp án: C. Ghi chú: Mục 4.3.2.
+Câu 41. Độ rộng dải tần mà WCDMA trong UMTS sử dụng là:
+A. 200 kHz
+B. 20 MHz
+C. 5 MHz
+D. 160 MHz
+Đáp án: C. Ghi chú: Mục 4.3.2.
+Câu 42. Kỹ thuật đa truy nhập ở chiều xuống (downlink) của LTE là:
+A. SC-FDMA
+B. OFDMA
+C. TDMA
+D. CDMA
+Đáp án: B. Ghi chú: Mục 4.4.2. Chiều lên dùng SC-FDMA.
+Câu 43. Mạng lõi của hệ thống LTE được gọi là:
+A. EPC (Evolved Packet Core)
+B. NSS
+C. UTRAN
+D. 5GC
+Đáp án: A. Ghi chú: Mục 4.4.1.
+Câu 44. Thực thể HSS trong mạng lõi EPC lưu trữ:
+A. Bản tin quảng bá Beacon
+B. Mã OVSF
+C. Cơ sở dữ liệu thuê bao
+D. Khung truyền vật lý
+Đáp án: C. Ghi chú: Mục 4.4.1. HSS tương tự HLR ở các thế hệ trước.
+Câu 45. Giao diện vô tuyến của mạng 5G được gọi là:
+A. UTRA
+B. E-UTRA
+C. GPRS
+D. 5G-NR (New Radio)
+Đáp án: D. Ghi chú: Mục 4.5.1.
+Câu 46. NOMA là viết tắt của:
+A. Network Operation and Management Architecture
+B. Narrowband Orthogonal Multi-carrier Access
+C. Non-Orthogonal Multiple Access
+D. New Optimized Mobile Antenna
+Đáp án: C. Ghi chú: Mục 4.5.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 8
+
+===PAGE===
+
+Câu 47. Dải tần FR1 của 5G là dải tần:
+A. Dưới 6 GHz
+B. Sóng milimet từ 24 GHz trở lên
+C. Quanh 60 GHz của WiGig
+D. Dưới 1 MHz
+Đáp án: A. Ghi chú: Mục 4.5.3. FR2 là sóng milimet.
+Câu 48. Thủ tục mạng dùng để báo cho thiết bị đang rảnh biết có cuộc gọi đến là:
+A. Tìm gọi (paging)
+B. Chuyển giao cứng
+C. Điều khiển công suất
+D. Cập nhật cell
+Đáp án: A. Ghi chú: Mục 4.2.2.
+Chương 5. Internet vạn vật và các công nghệ kết nối
+Câu 49. IoT là viết tắt của:
+A. Integrated Optical Technology
+B. Internet of Things
+C. Internet over Telephony
+D. Indoor Operation Terminal
+Đáp án: B. Ghi chú: Mục 5.1.1.
+Câu 50. Các công nghệ NB-IoT và LTE-M do tổ chức nào chuẩn hóa?
+A. Bluetooth SIG
+B. LoRa Alliance
+C. IEEE 802.15
+D. 3GPP
+Đáp án: D. Ghi chú: Mục 5.1.2. Thuộc nhóm Cellular IoT.
+Câu 51. Tổ chức chịu trách nhiệm chuẩn hóa và phát triển công nghệ Bluetooth hiện nay là:
+A. 3GPP
+B. Wi-Fi Alliance
+C. Bluetooth SIG
+D. ITU
+Đáp án: C. Ghi chú: Mục 5.2.1.
+Câu 52. Bluetooth năng lượng thấp (BLE) được giới thiệu lần đầu trong đặc tả:
+A. Bluetooth 1.0
+B. Bluetooth 2.0
+C. Bluetooth 4.0
+D. Bluetooth 5.0
+Đáp án: C. Ghi chú: Mục 5.2.2.
+Câu 53. Trong một piconet Bluetooth Classic, thiết bị chủ (master) điều phối tối đa bao nhiêu thiết
+bị tớ hoạt động tích cực?
+A. 3
+B. 7
+C. 8
+D. 255
+Đáp án: B. Ghi chú: Mục 5.2.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 9
+
+===PAGE===
+
+Câu 54. Chế độ LE 2M PHY được bổ sung từ Bluetooth 5.0 cho phép:
+A. Tăng phạm vi gấp 4 lần
+B. Tăng gấp đôi tốc độ truyền, tới 2 Mbit/s
+C. Định vị trong nhà theo góc
+D. Bỏ quảng bá
+Đáp án: B. Ghi chú: Mục 5.2.3.
+Câu 55. LoRa là kỹ thuật điều chế tầng vật lý độc quyền của công ty:
+A. Ericsson
+B. Google
+C. Qualcomm
+D. Semtech
+Đáp án: D. Ghi chú: Mục 5.3.1.
+Câu 56. CSS trong LoRa là viết tắt của:
+A. Channel Sense Sharing
+B. Chirp Spread Spectrum
+C. Carrier Sense Scheme
+D. Cell Selection Signal
+Đáp án: B. Ghi chú: Mục 5.3.1.
+Câu 57. Hệ số trải phổ (SF) của LoRa có thể cấu hình trong khoảng:
+A. SF1 đến SF4
+B. SF20 đến SF30
+C. SF7 đến SF12
+D. SF0 đến SF2
+Đáp án: C. Ghi chú: Mục 5.3.1.
+Câu 58. Kiến trúc mạng của LoRaWAN là:
+A. Hình sao của hình sao (star-of-stars)
+B. Mạng lưới (mesh) hoàn toàn
+C. Đường thẳng (bus)
+D. Vòng (ring)
+Đáp án: A. Ghi chú: Mục 5.3.2.
+Câu 59. Bốn thành phần chức năng cơ bản của nút cảm biến không dây là:
+A. Anten, loa, màn hình, bàn phím
+B. BTS, BSC, MSC, HLR
+C. Máy chủ ứng dụng, router, switch, firewall
+D. Đơn vị cảm biến, xử lý, thu phát và nguồn
+Đáp án: D. Ghi chú: Mục 5.4.1.
+Chương 6. An ninh trong mạng không dây và di động
+Câu 60. Chữ C trong bộ ba thuộc tính an toàn thông tin CIA là viết tắt của:
+A. Compatibility (tính tương thích)
+B. Connectivity (tính kết nối)
+C. Capacity (dung lượng)
+D. Confidentiality (tính bí mật)
+Đáp án: D. Ghi chú: Mục 6.1.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 10
+
+===PAGE===
+
+Câu 61. Nghe lén (eavesdropping) trong mạng không dây thuộc loại tấn công nào?
+A. Tấn công thụ động
+B. Tấn công chủ động
+C. Tấn công từ chối dịch vụ
+D. Tấn công bẻ khóa vật lý
+Đáp án: A. Ghi chú: Mục 6.1.
+Câu 62. Tấn công dùng điểm truy nhập giả mạo SSID để chặn bắt lưu lượng của nạn nhân thuộc
+dạng:
+A. Ping of Death
+B. SQL Injection
+C. Cross-site Scripting
+D. Man-in-the-Middle (Rogue/Fake AP)
+Đáp án: D. Ghi chú: Mục 6.1.
+Câu 63. Giao thức WEP sử dụng thuật toán mã hóa nào?
+A. RC4
+B. AES
+C. KASUMI
+D. SNOW 3G
+Đáp án: A. Ghi chú: Mục 6.2.
+Câu 64. WPA (2003) cải thiện bảo mật so với WEP nhờ giao thức:
+A. CCMP
+B. SAE
+C. EAP-TLS
+D. TKIP
+Đáp án: D. Ghi chú: Mục 6.2.
+Câu 65. WPA2 được chuẩn hóa trong chuẩn IEEE 802.11i và dùng thuật toán mã hóa:
+A. RC4 ở chế độ TKIP
+B. DES
+C. AES ở chế độ CCMP
+D. KASUMI
+Đáp án: C. Ghi chú: Mục 6.2.
+Câu 66. WPA3 thay thế cơ chế xác thực Pre-Shared Key bằng:
+A. WEP
+B. TKIP
+C. MIC
+D. SAE (Simultaneous Authentication of Equals)
+Đáp án: D. Ghi chú: Mục 6.2.
+Câu 67. Thuật toán dùng để mã hóa dữ liệu trên giao diện vô tuyến của GSM là:
+A. A3
+B. A5
+C. A8
+D. KASUMI
+Đáp án: B. Ghi chú: Mục 6.3.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 11
+
+===PAGE===
+
+Câu 68. Mạng UMTS khắc phục xác thực một chiều của GSM bằng giao thức:
+A. WEP
+B. AKA (xác thực hai chiều)
+C. TKIP
+D. WPA
+Đáp án: B. Ghi chú: Mục 6.3.
+Câu 69. Trong mạng 5G, định danh ẩn danh gửi trên giao diện vô tuyến có tên:
+A. IMEI
+B. SSID
+C. SUCI
+D. RAND
+Đáp án: C. Ghi chú: Mục 6.3.
+Câu 70. WIDS là viết tắt của:
+A. Wi-Fi Data Security
+B. Wide-area Internet Distribution System
+C. Wireless Intrusion Detection System
+D. Wireless Identity Digital Signature
+Đáp án: C. Ghi chú: Mục 6.4.
+Câu 71. PMF trong WPA3 là viết tắt của:
+A. Private Mobile Frequency
+B. Packet Multiplexing Function
+C. Power Management Feature
+D. Protected Management Frames
+Đáp án: D. Ghi chú: Mục 6.2.
+Chương 7. Các hướng phát triển mới của mạng không dây
+Câu 72. RSS trong cảm biến Wi-Fi là viết tắt của:
+A. Radio Spectrum Sharing
+B. Random Sequence Spreading
+C. Received Signal Strength
+D. Routing Signal Status
+Đáp án: C. Ghi chú: Mục 7.2.1.
+Câu 73. CSI trong cảm biến Wi-Fi là viết tắt của:
+A. Carrier Sense Interval
+B. Cell Selection Index
+C. Code Spreading Identifier
+D. Channel State Information
+Đáp án: D. Ghi chú: Mục 7.2.1.
+Câu 74. FMCW trong radar là viết tắt của:
+A. Fast Microwave Channel Width
+B. Fixed Multi-Carrier Wave
+C. Frequency Modulated Continuous Wave
+D. Frame Modulated Cellular Wave
+Đáp án: C. Ghi chú: Mục 7.2.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 12
+
+===PAGE===
+
+Câu 75. Mạng không dây phi mặt đất được 3GPP đưa vào phạm vi chuẩn hóa có tên viết tắt là:
+A. NTN
+B. WSN
+C. WPAN
+D. MEC
+Đáp án: A. Ghi chú: Mục 7.3.1.
+Câu 76. Nền tảng HAPS hoạt động ở độ cao khoảng:
+A. 200 m
+B. 2 km
+C. 20 km
+D. 2000 km
+Đáp án: C. Ghi chú: Mục 7.3.1.
+Câu 77. Vệ tinh quỹ đạo địa tĩnh (GEO) ở độ cao khoảng:
+A. 20 km
+B. 36.000 km
+C. 500 km
+D. 3.600 km
+Đáp án: B. Ghi chú: Mục 7.3.1.
+Câu 78. UAV là viết tắt của:
+A. Universal Antenna Vector
+B. Unmanned Aerial Vehicle (thiết bị bay không người lái)
+C. Ultra-wideband Access Value
+D. Unified Authentication Voucher
+Đáp án: B. Ghi chú: Mục 7.3.2.
+Câu 79. AI được ứng dụng trong tối ưu chuyển giao nhằm giảm hiện tượng nào?
+A. Hiệu ứng Doppler
+B. Nhiễu liên ký hiệu
+C. Chuyển giao qua lại không cần thiết (ping-pong handover)
+D. Shadowing
+Đáp án: C. Ghi chú: Mục 7.1.1.
+Câu 80. Radar xung xác định khoảng cách tới mục tiêu bằng cách đo:
+A. Tần số phách
+B. Thời gian trễ giữa lúc phát xung và lúc thu tín hiệu phản xạ
+C. Độ dịch Doppler
+D. Cường độ tín hiệu thu
+Đáp án: B. Ghi chú: Mục 7.2.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 13
+
+===PAGE===
+
+PHẦN II. MỨC 2 – THÔNG HIỂU
+GHI CHÚ BẬC BLOOM – THÔNG HIỂU (30%, 60 câu)
+Người học giải thích, so sánh, phân biệt, nêu lý do hoặc diễn giải ý nghĩa của khái niệm, nguyên lý bằng
+cách hiểu của mình.
+Từ khóa: vì sao, khác nhau ở điểm nào, giải thích, phân biệt, mục đích.
+Chương 1. Tổng quan về mạng không dây và di động
+Câu 81. Vì sao mô hình tế bào cho phép phục vụ nhiều thuê bao hơn so với dùng một trạm phát
+công suất rất lớn?
+A. Vì vùng phục vụ được chia thành nhiều ô nhỏ và tần số được tái sử dụng ở các ô đủ xa nhau
+B. Vì mỗi thuê bao được cấp riêng một tần số trên toàn quốc
+C. Vì trạm công suất lớn không thể phát được sóng vô tuyến
+D. Vì mỗi ô đều dùng chung một tần số duy nhất cho mọi thuê bao
+Đáp án: A. Ghi chú: Mục 1.1.1. Ý tưởng cốt lõi của Bell Labs: ô nhỏ, công suất thấp, tái sử dụng tần số.
+Câu 82. Điểm khác biệt căn bản của 2G so với 1G là:
+A. Chuyển sang mạng lõi toàn IP
+B. Bắt đầu hỗ trợ network slicing
+C. Chuyển từ TDMA sang FDMA
+D. Chuyển từ truyền dẫn tương tự sang truyền dẫn số
+Đáp án: D. Ghi chú: Mục 1.1.2. Số hóa tín hiệu thoại giúp tăng chất lượng, hiệu suất phổ và có SMS.
+Câu 83. Điểm khác nhau chủ yếu giữa WLAN và WWAN (mạng tế bào) xét theo tiêu chí phân loại
+của giáo trình là:
+A. WLAN chỉ dùng cho thoại, WWAN chỉ dùng cho dữ liệu
+B. WLAN không có điểm truy nhập, WWAN thì có
+C. WLAN dùng sóng quang, WWAN dùng sóng vô tuyến
+D. Phạm vi phủ sóng: WLAN vài chục đến vài trăm mét, WWAN tới hàng chục km mỗi trạm gốc
+Đáp án: D. Ghi chú: Mục 1.2. Phân loại dựa trên phạm vi phủ sóng của một nút mạng.
+Câu 84. Nút truy nhập không dây (AP/trạm gốc) trong kiến trúc tổng quát đảm nhiệm vai trò nào
+sau đây?
+A. Quản lý tài nguyên vô tuyến, điều khiển công suất và (trong mạng tế bào) thực hiện chuyển
+giao
+B. Lưu trữ cơ sở dữ liệu thuê bao và tính cước
+C. Cung cấp nội dung ứng dụng cho Internet
+D. Chỉ khuếch đại tín hiệu mà không xử lý gì khác
+Đáp án: A. Ghi chú: Mục 1.2. Nút truy nhập là điểm giao tiếp giữa thiết bị đầu cuối và phần còn lại của
+mạng.
+Câu 85. Vì sao mạng WPAN như Bluetooth thường không có khái niệm mạng lõi riêng biệt?
+A. Vì mô hình bốn khối chỉ là trừu tượng hóa; tùy công nghệ, một số khối được đơn giản hóa
+hoặc lược bỏ
+B. Vì Bluetooth không sử dụng sóng vô tuyến
+C. Vì Bluetooth chỉ hoạt động khi có kết nối Internet
+D. Vì Bluetooth luôn dùng mạng lõi của nhà mạng 5G
+Đáp án: A. Ghi chú: Mục 1.2. Giáo trình lưu ý ví dụ Bluetooth ngay sau mô hình bốn khối.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 14
+
+===PAGE===
+
+Câu 86. Vì sao IEEE 802.22 (WRAN) được xem là hướng phù hợp cho vùng nông thôn, vùng sâu
+vùng xa?
+A. Dùng sóng milimet 60 GHz cho tốc độ cực cao ở cự ly vài mét
+B. Dùng vệ tinh địa tĩnh làm điểm truy nhập
+C. Dùng cáp quang để giảm chi phí triển khai
+D. Khai thác băng tần trống của truyền hình analog, bán kính phủ sóng có thể tới vài chục km
+Đáp án: D. Ghi chú: Mục 1.2. WRAN: nhóm công nghệ đang nghiên cứu và chuẩn hóa nhằm cung cấp
+băng rộng cho vùng xa.
+Chương 2. Nguyên lý tầng vật lý trong thông tin vô tuyến
+Câu 87. Vì sao sóng milimet dùng cho 5G cho phép chế tạo anten nhỏ gọn nhưng lại có phạm vi
+phủ ngắn?
+A. Tần số cao nên bước sóng dài, cần anten lớn
+B. Tần số cao làm tăng công suất phát nên hết pin nhanh
+C. Tần số cao nên bước sóng rất ngắn (cỡ milimet) và suy hao trong không gian tự do tăng theo
+tần số
+D. Sóng milimet không bị phản xạ hay nhiễu xạ
+Đáp án: C. Ghi chú: Mục 2.1.1: λ = c/f; suy hao tăng khi f tăng.
+Câu 88. Trong công thức Shannon, SNR phải được tính theo thang tuyến tính (không phải dB) vì:
+A. Thang dB không áp dụng được cho công suất
+B. SNR trong log₂(1 + SNR) là tỉ số công suất tín hiệu trên nhiễu dạng thông thường
+C. Thang tuyến tính cho kết quả dung lượng nhỏ hơn
+D. Định lý Shannon chỉ áp dụng khi nhiễu bằng 0
+Đáp án: B. Ghi chú: Mục 2.1.4.
+Câu 89. Vì sao điều chế QAM bậc cao (256-QAM) kém bền vững trước nhiễu hơn QAM bậc thấp
+(QPSK)?
+A. Vì 256-QAM dùng ít bit hơn trên mỗi ký hiệu
+B. Vì 256-QAM chỉ điều chế pha, không điều chế biên độ
+C. Vì 256-QAM chiếm băng thông hẹp hơn QPSK
+D. Các điểm chòm sao nằm gần nhau hơn nên cần SNR cao hơn để tách đúng ký hiệu
+Đáp án: D. Ghi chú: Mục 2.1.3.
+Câu 90. TDMA khác FDMA ở chỗ:
+A. TDMA cấp cho mỗi người dùng một dải tần riêng
+B. TDMA chia sẻ chung dải tần nhưng cấp khe thời gian khác nhau cho từng người dùng
+C. TDMA gán mã trải phổ cho từng người dùng
+D. TDMA cho phép mọi người dùng phát đồng thời trên cùng tần số
+Đáp án: B. Ghi chú: Mục 2.1.5. FDMA – tần số; TDMA – thời gian; CDMA – mã.
+Câu 91. Kỹ thuật trải phổ nhân tín hiệu băng hẹp với chuỗi mã tốc độ chip cao nhằm:
+A. Mở rộng băng thông tín hiệu, cho phép nhiều người dùng dùng chung băng tần và tăng khả
+năng chống nhiễu
+B. Thu hẹp băng thông để tiết kiệm phổ
+C. Chuyển tín hiệu số thành tín hiệu quang
+D. Loại bỏ hoàn toàn hiện tượng đa đường
+Đáp án: A. Ghi chú: Mục 2.1.5.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 15
+
+===PAGE===
+
+Câu 92. Hiệu ứng Doppler gây khó khăn cho máy thu di động chủ yếu vì:
+A. Làm giảm độ lợi anten phát
+B. Làm lệch và trải rộng phổ tần của tín hiệu thu, gây khó đồng bộ và giải điều chế
+C. Làm tăng bước sóng của tín hiệu
+D. Làm mất hoàn toàn thành phần đa đường
+Đáp án: B. Ghi chú: Mục 2.1.6.
+Câu 93. Người dùng ở sau một tòa nhà vẫn thu được sóng nhờ cơ chế truyền lan nào?
+A. Phản xạ toàn phần
+B. Hiệu ứng Doppler
+C. Nhiễu xạ
+D. Song công phân chia theo thời gian
+Đáp án: C. Ghi chú: Mục 2.2.1. Nhiễu xạ cho phép sóng uốn qua cạnh vật cản vào vùng khuất.
+Câu 94. Điểm khác nhau cơ bản giữa shadowing (fading diện rộng) và fading nhanh là:
+A. Shadowing do vật cản lớn che khuất, biến thiên chậm; fading nhanh do giao thoa các thành
+phần đa đường, biến thiên rất nhanh
+B. Shadowing do hiệu ứng Doppler, fading nhanh do vật cản lớn
+C. Shadowing biến thiên theo bước sóng, fading nhanh theo hàng trăm mét
+D. Hai hiện tượng giống nhau về nguyên nhân và quy mô
+Đáp án: A. Ghi chú: Mục 2.4.
+Câu 95. COST-231 Hata khác mô hình Hata nguyên bản ở điểm nào?
+A. Chỉ áp dụng cho môi trường trong nhà
+B. Chỉ áp dụng cho tần số dưới 150 MHz
+C. Không phụ thuộc chiều cao anten trạm gốc
+D. Mở rộng dải tần áp dụng lên tới 2000 MHz và có hệ số hiệu chỉnh C_M theo loại đô thị
+Đáp án: D. Ghi chú: Mục 2.3.2.
+Câu 96. Phân tập không gian trong MIMO mang lại lợi ích chính là:
+A. Tăng tốc độ bằng cách truyền nhiều luồng độc lập
+B. Giảm số anten cần dùng
+C. Tăng độ tin cậy của liên kết thông qua nhiều đường truyền độc lập
+D. Loại bỏ nhu cầu mã sửa lỗi
+Đáp án: C. Ghi chú: Mục 2.5. Ghép kênh không gian mới là lợi ích về tốc độ.
+Chương 3. WiFi và mạng cục bộ không dây (WLAN)
+Câu 97. Chế độ infrastructure BSS khác chế độ IBSS (ad-hoc) ở điểm nào?
+A. Các trạm không cần cơ chế điều khiển truy nhập môi trường
+B. Chỉ cho phép đúng hai trạm kết nối
+C. Các trạm giao tiếp thông qua một điểm truy nhập (AP) trung gian
+D. Không dùng sóng vô tuyến
+Đáp án: C. Ghi chú: Mục 3.1.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 16
+
+===PAGE===
+
+Câu 98. Vì sao vấn đề nút ẩn gây va chạm trong WLAN?
+A. Vì AP phát với công suất quá lớn
+B. Hai trạm A và C không nghe được nhau nhưng cùng nằm trong tầm nghe của B, nên cùng phát
+tới B
+C. Vì các trạm dùng cùng một địa chỉ MAC
+D. Vì khung ACK luôn bị mất
+Đáp án: B. Ghi chú: Mục 3.1.3.
+Câu 99. NAV (Network Allocation Vector) giúp trạm:
+A. Mã hóa khung dữ liệu
+B. Tăng công suất phát khi gặp va chạm
+C. Chọn kênh 5 GHz thay cho 2,4 GHz
+D. Biết môi trường sắp bị chiếm dụng trong bao lâu và tự trì hoãn truyền
+Đáp án: D. Ghi chú: Mục 3.1.3 và 3.2.2.
+Câu 100. Vì sao SIFS được thiết kế ngắn hơn DIFS?
+A. Để tiết kiệm bit trong khung MAC
+B. Để tăng độ rộng kênh
+C. Để trạm khác có cơ hội truyền trước
+D. Để chuỗi RTS/CTS/DATA/ACK được ưu tiên hoàn tất, không bị trạm khác chen ngang
+Đáp án: D. Ghi chú: Mục 3.1.3.
+Câu 101. Vì sao RTS/CTS thường chỉ được bật cho khung có kích thước lớn hơn ngưỡng RTS
+threshold?
+A. Vì khung nhỏ không thể bị va chạm
+B. Vì RTS/CTS chỉ hoạt động ở băng 5 GHz
+C. Vì thủ tục này làm tăng độ trễ và chi phí truyền dẫn, chỉ đáng dùng khi khung lớn
+D. Vì RTS/CTS thay thế hoàn toàn cho ACK
+Đáp án: C. Ghi chú: Mục 3.1.3.
+Câu 102. Khung Beacon, khung RTS/CTS/ACK lần lượt thuộc loại khung nào của 802.11?
+A. Khung điều khiển; khung dữ liệu
+B. Khung quản lý; khung điều khiển
+C. Khung dữ liệu; khung quản lý
+D. Khung quản lý; khung quản lý
+Đáp án: B. Ghi chú: Mục 3.2.2.
+Câu 103. Băng tần 5 GHz có phạm vi phủ sóng ngắn hơn và xuyên tường kém hơn 2,4 GHz vì:
+A. Suy hao truyền sóng tăng theo tần số
+B. Công suất phát cho phép thấp hơn hẳn
+C. Anten ở 5 GHz luôn kém hơn
+D. Bước sóng ở 5 GHz dài hơn nên khó xuyên vật cản
+Đáp án: A. Ghi chú: Mục 3.1.2.
+Câu 104. Triết lý thiết kế của 802.11ax (Wi-Fi 6) khác các thế hệ trước ở chỗ:
+A. Chỉ tăng tốc độ đỉnh cho một người dùng
+B. Bỏ hẳn băng tần 5 GHz
+C. Loại bỏ cơ chế đa truy nhập
+D. Tập trung cải thiện hiệu năng tổng thể khi có mật độ thiết bị kết nối đồng thời cao, không chỉ
+tăng tốc độ đỉnh
+Đáp án: D. Ghi chú: Mục 3.3.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 17
+
+===PAGE===
+
+Câu 105. Chuẩn 802.11g tương thích ngược với 802.11b nhờ:
+A. Chỉ hoạt động ở băng 5 GHz
+B. Hoạt động ở băng 2,4 GHz và bổ sung OFDM để đạt 54 Mbit/s
+C. Dùng điều chế 4096-QAM
+D. Dùng sóng milimet 60 GHz
+Đáp án: B. Ghi chú: Mục 3.3.1.
+Chương 4. Kiến trúc và công nghệ mạng di động tế bào (2G–5G)
+Câu 106. Khi giảm hệ số tái sử dụng tần số N, điều gì xảy ra?
+A. Mỗi ô được cấp ít kênh hơn và can nhiễu giảm
+B. Dung lượng và can nhiễu đều giảm
+C. Mỗi ô được cấp nhiều kênh hơn (dung lượng tăng) nhưng can nhiễu đồng kênh cao hơn
+D. Dung lượng và can nhiễu đều không đổi
+Đáp án: C. Ghi chú: Mục 4.1.1.
+Câu 107. Vì sao CDMA có thể dùng hệ số tái sử dụng tần số N = 1?
+A. Vì CDMA không dùng sóng vô tuyến
+B. Vì mỗi ô dùng một tần số khác nhau hoàn toàn
+C. Vì người dùng được phân biệt bằng mã trải phổ nên can nhiễu giữa các ô có thể được kiểm
+soát
+D. Vì CDMA không bị ảnh hưởng bởi can nhiễu
+Đáp án: C. Ghi chú: Mục 4.1.1 và 4.3.
+Câu 108. Điểm khác nhau giữa chuyển giao cứng và chuyển giao mềm là:
+A. Chuyển giao cứng chỉ dùng cho dữ liệu, chuyển giao mềm chỉ cho thoại
+B. Chuyển giao cứng ngắt ô cũ rồi mới nối ô mới; chuyển giao mềm duy trì kết nối với nhiều ô
+trong lúc chuyển
+C. Chuyển giao cứng nối ô mới trước khi ngắt ô cũ
+D. Hai loại giống nhau
+Đáp án: B. Ghi chú: Mục 4.1.2. Chuyển giao mềm là đặc trưng của CDMA/UMTS.
+Câu 109. Chức năng chính của BSC trong GSM là:
+A. Lưu khóa bí mật của thuê bao
+B. Kết nối trực tiếp ra PSTN
+C. Cấp phát địa chỉ IP
+D. Quản lý nhóm BTS, cấp phát kênh vô tuyến, điều khiển công suất và quyết định chuyển giao
+Đáp án: D. Ghi chú: Mục 4.2.1.
+Câu 110. HLR khác VLR ở chỗ:
+A. HLR lưu thông tin tạm thời; VLR lưu thông tin cố định
+B. HLR nằm ở thiết bị di động; VLR nằm ở trạm gốc
+C. Hai thực thể giống hệt nhau
+D. HLR lưu thông tin thuê bao cố định; VLR lưu thông tin tạm thời của thuê bao đang ở vùng của
+một MSC
+Đáp án: D. Ghi chú: Mục 4.2.1.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 18
+
+===PAGE===
+
+Câu 111. Vì sao UMTS cần điều khiển công suất vòng kín với tần suất rất cao (1500 lần/giây)?
+A. Để tiết kiệm băng thông kênh điều khiển
+B. Để tăng bậc điều chế
+C. Để hạn chế hiệu ứng gần – xa, khi thiết bị gần trạm phát mạnh lấn át thiết bị ở xa
+D. Để thay thế thủ tục chuyển giao
+Đáp án: C. Ghi chú: Mục 4.3.3.
+Câu 112. Trong UMTS, mã xáo trộn (scrambling code) được dùng chủ yếu để:
+A. Phân biệt tín hiệu của các ô mạng khác nhau
+B. Phân tách người dùng trong cùng một ô theo cây nhị phân
+C. Mã hóa dữ liệu thoại
+D. Đồng bộ khung TDMA
+Đáp án: A. Ghi chú: Mục 4.3.2.
+Câu 113. LTE dùng SC-FDMA ở chiều lên thay vì OFDMA vì:
+A. SC-FDMA có tỉ số công suất đỉnh trên trung bình (PAPR) thấp hơn, tiết kiệm pin thiết bị
+B. SC-FDMA có tốc độ cao hơn OFDMA
+C. SC-FDMA không cần sóng mang con
+D. SC-FDMA hỗ trợ MIMO còn OFDMA thì không
+Đáp án: A. Ghi chú: Mục 4.4.2.
+Câu 114. Thay đổi kiến trúc căn bản của LTE so với các thế hệ trước là:
+A. Dùng lại TDMA cho mọi chiều
+B. Thêm miền chuyển mạch kênh tốc độ cao
+C. Dùng trạm gốc BSC thay eNodeB
+D. Loại bỏ miền chuyển mạch kênh, chuyển sang mạng lõi toàn IP; thoại truyền dưới dạng gói IP
+(VoLTE)
+Đáp án: D. Ghi chú: Mục 4.4.1.
+Câu 115. Massive MIMO với hàng chục đến hàng trăm phần tử anten giúp 5G nhờ:
+A. Tạo búp sóng hẹp (beamforming) tập trung năng lượng vào từng thiết bị, giảm can nhiễu và
+phục vụ nhiều người dùng đồng thời
+B. Giảm số lượng người dùng được phục vụ
+C. Giảm bậc điều chế cần dùng
+D. Thay thế hoàn toàn mạng lõi
+Đáp án: A. Ghi chú: Mục 4.5.2.
+Câu 116. Điện toán biên di động (MEC) giúp giảm độ trễ vì:
+A. Tăng công suất phát của thiết bị
+B. Đưa năng lực tính toán và lưu trữ ra gần người dùng, tại hoặc gần trạm gốc
+C. Dùng vệ tinh GEO làm máy chủ
+D. Nén dữ liệu bằng mã Hamming
+Đáp án: B. Ghi chú: Mục 4.5.3.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 19
+
+===PAGE===
+
+Chương 5. Internet vạn vật và các công nghệ kết nối
+Câu 117. Nhược điểm của Cellular IoT so với LPWAN phi cấp phép (như LoRa) là:
+A. Không dùng được trong nhà
+B. Người dùng phải trả phí thuê bao dịch vụ mạng
+C. Không hỗ trợ thiết bị chạy pin
+D. Không có chuẩn hóa
+Đáp án: B. Ghi chú: Mục 5.1.2.
+Câu 118. BLE tiết kiệm năng lượng hơn Bluetooth Classic nhờ:
+A. Giảm số kênh quảng bá, đơn giản hóa thủ tục kết nối và cấu hình chu kỳ kết nối linh hoạt
+B. Tăng công suất phát
+C. Dùng 79 kênh quảng bá thay vì 3 kênh
+D. Luôn giữ thu phát ở trạng thái hoạt động
+Đáp án: A. Ghi chú: Mục 5.2.2.
+Câu 119. Trải phổ nhảy tần (FHSS) giúp Bluetooth Classic:
+A. Chống nhiễu băng hẹp trong băng ISM 2,4 GHz đông đúc
+B. Tăng độ rộng kênh lên 160 MHz
+C. Loại bỏ nhu cầu ghép cặp
+D. Giảm số thiết bị tối đa
+Đáp án: A. Ghi chú: Mục 5.2.2.
+Câu 120. Vì sao máy thu LoRa có thể khôi phục tín hiệu dù công suất thu thấp hơn mức nhiễu nền?
+A. Nhờ tăng bậc điều chế lên 256-QAM
+B. Nhờ nhảy tần 1600 lần/giây
+C. Nhờ dùng anten MIMO
+D. Nhờ khuếch đại xử lý (processing gain) lớn khi tương quan với dạng sóng chirp đã biết
+Đáp án: D. Ghi chú: Mục 5.3.1.
+Câu 121. Khi tăng hệ số trải phổ SF trong LoRa thì:
+A. Tốc độ tăng và phạm vi tăng
+B. Tốc độ dữ liệu giảm nhưng phạm vi phủ sóng tăng
+C. Tốc độ tăng nhưng phạm vi giảm
+D. Tốc độ và phạm vi đều không đổi
+Đáp án: B. Ghi chú: Mục 5.3.1.
+Câu 122. Phân biệt đúng các lớp thiết bị LoRaWAN:
+A. Lớp A tốn năng lượng nhất; lớp C tiết kiệm nhất
+B. Lớp B không dùng beacon
+C. Lớp A tiết kiệm năng lượng nhất; lớp B thêm cửa sổ thu định kỳ đồng bộ bằng beacon; lớp C
+gần như luôn mở thu
+D. Cả ba lớp có mức tiêu thụ năng lượng như nhau
+Đáp án: C. Ghi chú: Mục 5.3.2.
+Câu 123. Máy chủ mạng (network server) trong LoRaWAN có vai trò:
+A. Điều chế tín hiệu chirp tại cảm biến
+B. Cung cấp nguồn điện cho gateway
+C. Cấp địa chỉ IP công cộng cho từng cảm biến
+D. Loại bỏ dữ liệu trùng lặp, quản lý phiên và định tuyến dữ liệu tới máy chủ ứng dụng
+Đáp án: D. Ghi chú: Mục 5.3.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 20
+
+===PAGE===
+
+Câu 124. Nút neo (anchor node) trong WSN có vai trò:
+A. Là nút đã biết trước vị trí, làm mốc để định vị các nút khác
+B. Là nút gốc thu gom dữ liệu
+C. Là nút chủ cụm cố định
+D. Là nút chỉ dùng để sạc pin
+Đáp án: A. Ghi chú: Mục 5.4.2.
+Câu 125. Luân phiên vai trò nút chủ cụm và tổng hợp dữ liệu trong định tuyến phân cấp WSN
+nhằm:
+A. Tăng độ trễ để tiết kiệm băng thông
+B. Phân bổ đều tiêu hao năng lượng và giảm lượng dữ liệu truyền, kéo dài tuổi thọ mạng
+C. Tăng số lần truyền để dự phòng
+D. Giảm số nút cảm biến
+Đáp án: B. Ghi chú: Mục 5.4.3.
+Chương 6. An ninh trong mạng không dây và di động
+Câu 126. Điểm khác nhau cơ bản giữa tấn công thụ động và tấn công chủ động là:
+A. Thụ động luôn gây gián đoạn dịch vụ
+B. Chủ động chỉ nghe lén
+C. Hai loại giống nhau
+D. Thụ động chỉ thu và phân tích tín hiệu nên khó bị phát hiện; chủ động phát tín hiệu hoặc can
+thiệp vào hệ thống
+Đáp án: D. Ghi chú: Mục 6.1.
+Câu 127. Điểm yếu chí mạng của WEP là:
+A. Dùng khóa quá dài
+B. Dùng AES nên chậm
+C. Vector khởi tạo IV chỉ 24 bit nên dễ lặp lại, cho phép suy luận ngược khóa
+D. Không mã hóa dữ liệu
+Đáp án: C. Ghi chú: Mục 6.2.
+Câu 128. TKIP vẫn dựa trên RC4 nhằm mục đích:
+A. Tăng độ dài khóa lên 256 bit
+B. Bỏ hẳn kiểm tra toàn vẹn
+C. Thay thế xác thực 802.1X
+D. Tương thích ngược với phần cứng WEP cũ, không cần nâng cấp chip xử lý
+Đáp án: D. Ghi chú: Mục 6.2.
+Câu 129. Mã MIC bổ sung trong WPA/TKIP có tác dụng:
+A. Tăng tốc độ truyền
+B. Mã hóa SSID
+C. Kiểm tra tính toàn vẹn, chống giả mạo và sửa đổi dữ liệu
+D. Cấp địa chỉ IP
+Đáp án: C. Ghi chú: Mục 6.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 21
+
+===PAGE===
+
+Câu 130. Vì sao WPA2-Personal bị đe dọa nếu kẻ tấn công thu được bốn bản tin bắt tay?
+A. Có thể giải mã trực tiếp bằng RC4
+B. Có thể dò mật khẩu ngoại tuyến bằng từ điển
+C. Có thể tắt AP từ xa
+D. Có thể đổi SSID của AP
+Đáp án: B. Ghi chú: Mục 6.2.
+Câu 131. Bảo mật chuyển tiếp (forward secrecy) của WPA3 nghĩa là:
+A. Mật khẩu không bao giờ hết hạn
+B. Chỉ mã hóa dữ liệu chiều xuống
+C. Lộ mật khẩu sau này không làm lộ nội dung các phiên đã mã hóa trước đó
+D. Khóa không cần thay đổi giữa các phiên
+Đáp án: C. Ghi chú: Mục 6.2.
+Câu 132. Vì sao xác thực một chiều của GSM tạo điều kiện cho tấn công trạm gốc giả (IMSI
+Catcher)?
+A. Vì mạng xác thực thuê bao nhưng thuê bao không xác thực được mạng
+B. Vì thuật toán A5 quá dài
+C. Vì SIM không lưu khóa Ki
+D. Vì GSM không dùng sóng vô tuyến
+Đáp án: A. Ghi chú: Mục 6.3.
+Câu 133. Mô hình phòng thủ theo chiều sâu (defense-in-depth) có nghĩa là:
+A. Chỉ dùng một firewall rất mạnh
+B. Dùng nhiều lớp cơ chế an ninh độc lập, bổ sung cho nhau
+C. Chỉ mã hóa ở tầng ứng dụng
+D. Chỉ dùng mật khẩu dài
+Đáp án: B. Ghi chú: Mục 6.4.
+Câu 134. Tấn công De-authentication Flood thành công trên 802.11 nguyên bản vì:
+A. Khung dữ liệu quá ngắn
+B. Dùng băng 60 GHz
+C. Các khung quản lý không được bảo vệ toàn vẹn nên có thể bị giả mạo
+D. AP không có địa chỉ MAC
+Đáp án: C. Ghi chú: Mục 6.1.
+Chương 7. Các hướng phát triển mới của mạng không dây
+Câu 135. Học chuyển giao (transfer learning) là kỹ thuật:
+A. Huấn luyện lại từ đầu mọi lần
+B. Gửi dữ liệu thô về máy chủ
+C. Tận dụng mô hình đã huấn luyện ở kịch bản nguồn rồi tinh chỉnh với ít dữ liệu của kịch bản
+đích
+D. Chỉ dùng được cho radar
+Đáp án: C. Ghi chú: Mục 7.1.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 22
+
+===PAGE===
+
+Câu 136. Học liên kết (federated learning) phù hợp ứng dụng chú trọng riêng tư vì:
+A. Dữ liệu được mã hóa bằng WEP
+B. Dữ liệu thô không rời thiết bị, chỉ gửi cập nhật tham số mô hình
+C. Dữ liệu được gửi toàn bộ về máy chủ
+D. Không dùng mô hình học máy
+Đáp án: B. Ghi chú: Mục 7.1.2.
+Câu 137. Khác biệt chính giữa RSS và CSI là:
+A. RSS là giá trị vô hướng tổng năng lượng thu; CSI cho biên độ và pha tại từng sóng mang con
+B. RSS cho pha từng sóng mang con; CSI chỉ cho tổng năng lượng
+C. RSS chỉ có ở radar; CSI chỉ có ở Bluetooth
+D. Hai đại lượng như nhau
+Đáp án: A. Ghi chú: Mục 7.2.1.
+Câu 138. Cảm biến Wi-Fi hoạt động được vì:
+A. Chuyển động của người làm thay đổi các thành phần đa đường phản xạ của tín hiệu
+B. Người mang thiết bị cảm biến trên người
+C. Wi-Fi phát tia hồng ngoại
+D. Mỗi người có địa chỉ MAC cố định
+Đáp án: A. Ghi chú: Mục 7.2.1.
+Câu 139. Trong radar FMCW, tần số phách (beat frequency) tỉ lệ thuận với:
+A. Khối lượng mục tiêu
+B. Màu sắc mục tiêu
+C. Khoảng cách tới mục tiêu
+D. Độ tuổi thiết bị
+Đáp án: C. Ghi chú: Mục 7.2.2.
+Câu 140. Vì sao mạng vệ tinh LEO cần một chòm nhiều vệ tinh phối hợp?
+A. Vì LEO nằm cố định trên đỉnh đầu
+B. Vệ tinh chuyển động nhanh so với mặt đất nên phải có nhiều vệ tinh để duy trì vùng phủ liên
+tục
+C. Vì LEO có vùng phủ rộng hơn GEO
+D. Vì LEO không cần anten
+Đáp án: B. Ghi chú: Mục 7.3.1.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 23
+
+===PAGE===
+
+PHẦN III. MỨC 3 – VẬN DỤNG
+GHI CHÚ BẬC BLOOM – VẬN DỤNG (20%, 40 câu)
+Người học áp dụng công thức, nguyên lý vào bài toán, tình huống cụ thể quen thuộc để tính toán hoặc lựa
+chọn giải pháp.
+Từ khóa: tính, xác định, chọn cấu hình, áp dụng vào tình huống.
+Chương 1. Tổng quan về mạng không dây và di động
+Câu 141. Một sinh viên dùng đồng hồ thông minh, tai nghe không dây và điện thoại kết nối trực
+tiếp với nhau trong phạm vi vài mét. Hệ thống này thuộc nhóm mạng nào?
+A. WLAN
+B. WMAN
+C. WWAN
+D. WPAN
+Đáp án: D. Ghi chú: Mục 1.2. Kết nối thiết bị cá nhân ở khoảng cách gần là đặc trưng của WPAN.
+Câu 142. Khi áp dụng mô hình bốn khối vào mạng Wi-Fi gia đình, bộ phát Wi-Fi (router/AP)
+tương ứng với khối nào?
+A. Thiết bị đầu cuối
+B. Mạng lõi/hạ tầng truyền dẫn
+C. Nút truy nhập không dây
+D. Mạng bên ngoài
+Đáp án: C. Ghi chú: Mục 1.2. Laptop/điện thoại là thiết bị đầu cuối; router là nút truy nhập; Internet là
+mạng ngoài.
+Câu 143. Một nhà mạng cần cung cấp truy nhập băng rộng cho một khu vực đô thị có bán kính vài
+km. Nhóm công nghệ phù hợp theo cách phân loại của giáo trình là:
+A. WMAN (ví dụ WiMAX – IEEE 802.16)
+B. WPAN (ví dụ Bluetooth)
+C. WLAN (ví dụ Wi-Fi gia đình)
+D. WRAN (ví dụ chỉ dành cho vùng sâu vùng xa)
+Đáp án: A. Ghi chú: Mục 1.2. WMAN có phạm vi vài km, hướng tới truy nhập băng rộng đô thị.
+Câu 144. Một nhà mạng muốn khôi phục tạm thời vùng phủ sóng bị hỏng sau bão trong vài ngày.
+Xu hướng công nghệ nào của giáo trình đáp ứng trực tiếp yêu cầu này?
+A. Mạng cảm biến dựa trên tín hiệu Wi-Fi (CSI)
+B. Mạng không dây trên không dùng UAV hoặc HAPS làm trạm gốc linh hoạt
+C. Học liên kết giữa các thiết bị đầu cuối
+D. Nâng bậc điều chế lên 4096-QAM
+Đáp án: B. Ghi chú: Mục 1.3. UAV/HAPS phục vụ mở rộng vùng phủ tạm thời hoặc ứng phó thiên tai.
+Chương 2. Nguyên lý tầng vật lý trong thông tin vô tuyến
+Câu 145. Bước sóng của tín hiệu 5 GHz trong không gian tự do (c ≈ 3×10⁸ m/s) là:
+A. 60 cm
+B. 0,6 cm
+C. 16,7 cm
+D. 6 cm
+Đáp án: D. Ghi chú: λ = c/f = 3×10⁸ / 5×10⁹ = 0,06 m.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 24
+
+===PAGE===
+
+Câu 146. Một thiết bị chuyển động 108 km/h (30 m/s) thẳng hướng về trạm gốc (θ = 0), sóng mang
+2,1 GHz. Độ dịch tần Doppler là:
+A. 21 Hz
+B. 210 Hz
+C. 630 Hz
+D. 2,1 kHz
+Đáp án: B. Ghi chú: f_d = (v/c)·f_c = (30/3×10⁸)·2,1×10⁹ = 210 Hz.
+Câu 147. Kênh truyền có băng thông 10 MHz và SNR = 15 (tuyến tính). Dung lượng Shannon là:
+A. 40 Mbit/s
+B. 150 Mbit/s
+C. 15 Mbit/s
+D. 100 Mbit/s
+Đáp án: A. Ghi chú: C = 10×10⁶·log₂(16) = 40 Mbit/s.
+Câu 148. Máy phát có công suất 0,5 W. Công suất này tương ứng khoảng bao nhiêu dBm?
+A. 30 dBm
+B. 23 dBm
+C. 27 dBm
+D. -3 dBm
+Đáp án: C. Ghi chú: 500 mW → 10·log₁₀(500) ≈ 27 dBm.
+Câu 149. Theo công thức Friis, suy hao không gian tự do ở f = 900 MHz, d = 2 km xấp xỉ:
+A. 105,5 dB
+B. 97,5 dB
+C. 91,5 dB
+D. 120,0 dB
+Đáp án: B. Ghi chú: 32,44 + 20·log₁₀2 + 20·log₁₀900 ≈ 32,44 + 6,02 + 59,08 ≈ 97,5 dB.
+Câu 150. Một bộ mã có khoảng cách Hamming tối thiểu d_min = 7. Số lỗi bit tối đa mà bộ mã có
+thể phát hiện và sửa lần lượt là:
+A. Phát hiện 6, sửa 3
+B. Phát hiện 7, sửa 3
+C. Phát hiện 6, sửa 6
+D. Phát hiện 3, sửa 6
+Đáp án: A. Ghi chú: Phát hiện d_min − 1 = 6; sửa ⌊(d_min − 1)/2⌋ = 3.
+Chương 3. WiFi và mạng cục bộ không dây (WLAN)
+Câu 151. Một trường học muốn sinh viên di chuyển giữa các tầng mà không bị mất kết nối. Cấu
+hình nào phù hợp?
+A. Mỗi AP dùng một SSID khác nhau
+B. Chuyển toàn bộ sang chế độ ad-hoc IBSS
+C. Các AP dùng cùng SSID và được nối với nhau qua hệ thống phân phối để tạo ESS
+D. Tắt DS để tránh xung đột
+Đáp án: C. Ghi chú: Mục 3.1.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 25
+
+===PAGE===
+
+Câu 152. Hai máy tính A và C nằm hai đầu một phòng lớn, không nghe được nhau nhưng cùng kết
+nối tới AP B và thường xuyên va chạm. Biện pháp trực tiếp là:
+A. Tăng điều chế lên 256-QAM
+B. Kích hoạt thủ tục RTS/CTS
+C. Chuyển AP sang chế độ ad-hoc
+D. Giảm độ rộng kênh xuống 20 MHz
+Đáp án: B. Ghi chú: Mục 3.1.3.
+Câu 153. Với RTS threshold = 1000 byte, một khung dữ liệu 200 byte sẽ được truyền như thế nào?
+A. Luôn gửi RTS trước
+B. Bị loại bỏ vì quá nhỏ
+C. Truyền trực tiếp DATA rồi chờ ACK, không dùng RTS/CTS
+D. Chuyển sang băng 5 GHz
+Đáp án: C. Ghi chú: Mục 3.1.3.
+Câu 154. Một nông trại cần kết nối hàng nghìn cảm biến chạy pin trong bán kính khoảng 1 km
+bằng họ Wi-Fi. Chuẩn phù hợp nhất là:
+A. 802.11ah (HaLow)
+B. 802.11ad (WiGig)
+C. 802.11ac (Wi-Fi 5)
+D. 802.11b
+Đáp án: A. Ghi chú: Mục 3.4.1.
+Câu 155. Cần truyền video chất lượng rất cao giữa máy tính và màn hình trong cùng một phòng,
+không cần xuyên tường. Chuẩn Wi-Fi phù hợp nhất là:
+A. 802.11af (White-Fi)
+B. 802.11ah (HaLow)
+C. 802.11g
+D. WiGig (802.11ad/ay)
+Đáp án: D. Ghi chú: Mục 3.4.2.
+Câu 156. Sân vận động có hàng nghìn thiết bị kết nối đồng thời. Chuẩn và kỹ thuật nào giúp phục
+vụ nhiều trạm trong cùng một khung truyền?
+A. 802.11b với DSSS
+B. Wi-Fi 6 (802.11ax) với OFDMA và các đơn vị tài nguyên (RU)
+C. 802.11n với kênh 40 MHz
+D. 802.11a với 64-QAM
+Đáp án: B. Ghi chú: Mục 3.3.2.
+Chương 4. Kiến trúc và công nghệ mạng di động tế bào (2G–5G)
+Câu 157. Nhà mạng có 420 kênh tần số và dùng hệ số tái sử dụng N = 4. Mỗi ô được cấp bao nhiêu
+kênh?
+A. 84 kênh
+B. 60 kênh
+C. 105 kênh
+D. 140 kênh
+Đáp án: C. Ghi chú: 420 / 4 = 105.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 26
+
+===PAGE===
+
+Câu 158. Mạng có 21 ô, dùng N = 7 với 280 kênh tổng cộng (mỗi ô 40 kênh). Tổng số kênh có thể
+dùng đồng thời trên toàn mạng là:
+A. 840 kênh
+B. 280 kênh
+C. 588 kênh
+D. 40 kênh
+Đáp án: A. Ghi chú: 21 ô × 40 kênh = 840 nhờ tái sử dụng tần số.
+Câu 159. Khung TDMA của GSM dài 4,615 ms gồm 8 khe. Nếu một người dùng chiếm đúng một
+khe mỗi khung, khoảng thời gian giữa hai lần phát liên tiếp của người đó là:
+A. 4,615 ms
+B. 0,577 ms
+C. 8 ms
+D. 1 ms
+Đáp án: A. Ghi chú: Mục 4.2.2. Mỗi khung một khe → chu kỳ bằng độ dài khung.
+Câu 160. Một khối tài nguyên LTE gồm 12 sóng mang con (180 kHz). Băng thông của 25 khối tài
+nguyên là:
+A. 2,25 MHz
+B. 9 MHz
+C. 18 MHz
+D. 4,5 MHz
+Đáp án: D. Ghi chú: Mục 4.4.2. 25 × 180 kHz = 4500 kHz.
+Câu 161. Điều khiển công suất vòng kín của UMTS thực hiện 1500 lần/giây. Chu kỳ giữa hai lần
+điều chỉnh xấp xỉ:
+A. 1,5 ms
+B. 6,7 ms
+C. 0,67 ms
+D. 15 ms
+Đáp án: C. Ghi chú: Mục 4.3.3. 1/1500 ≈ 0,667 ms.
+Câu 162. Trong cây OVSF, mã C(4,1) đang được cấp phát. Mã nào vẫn có thể cấp phát đồng thời
+mà không phá vỡ tính trực giao?
+A. C(4,2) (nhánh anh em, không cùng nhánh cha–con)
+B. C(8,1) (mã con của C(4,1))
+C. C(2,1) (mã cha của C(4,1))
+D. C(1,1) (mã gốc)
+Đáp án: A. Ghi chú: Mục 4.3.2. Không cấp phát hai mã nằm trong cùng nhánh cha–con.
+Câu 163. Ghép đúng: (1) phẫu thuật từ xa, (2) phát video 4K tại sân vận động, (3) một triệu đồng
+hồ nước thông minh với các kịch bản 5G:
+A. (1) eMBB; (2) URLLC; (3) mMTC
+B. (1) mMTC; (2) eMBB; (3) URLLC
+C. (1) URLLC; (2) eMBB; (3) mMTC
+D. (1) URLLC; (2) mMTC; (3) eMBB
+Đáp án: C. Ghi chú: Mục 4.5.1.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 27
+
+===PAGE===
+
+Câu 164. Trong NOMA, hai người dùng: A gần trạm (kênh tốt), B ở xa (kênh kém). Phát biểu đúng
+là:
+A. A được cấp công suất lớn hơn; máy thu của B dùng SIC
+B. Hai người dùng phát ở các tần số trực giao khác nhau
+C. Máy thu của A không cần xử lý gì thêm
+D. B được cấp công suất lớn hơn; máy thu của A dùng SIC giải mã và loại bỏ tín hiệu của B trước
+rồi mới giải mã tín hiệu của mình
+Đáp án: D. Ghi chú: Mục 4.5.2.
+Chương 5. Internet vạn vật và các công nghệ kết nối
+Câu 165. Bluetooth Classic nhảy tần 1600 lần/giây. Thời gian lưu lại trên mỗi tần số xấp xỉ:
+A. 62,5 µs
+B. 1,6 ms
+C. 625 µs
+D. 6,25 ms
+Đáp án: C. Ghi chú: Mục 5.2.2. 1/1600 s = 625 µs.
+Câu 166. Cảm biến đặt trong nhà máy, cách gateway LoRaWAN khoảng 300 m, cần gửi nhiều dữ
+liệu hơn và tiết kiệm pin. Nên ưu tiên:
+A. SF12 để tối đa phạm vi
+B. Tắt điều chế chirp
+C. SF thấp (ví dụ SF7) để tăng tốc độ, giảm thời gian phát
+D. Chuyển sang Bluetooth Classic
+Đáp án: C. Ghi chú: Mục 5.3.1.
+Câu 167. Máy bơm cần nhận lệnh điều khiển gần như tức thời và có nguồn điện lưới. Lớp thiết bị
+LoRaWAN phù hợp là:
+A. Lớp C
+B. Lớp A
+C. Lớp B
+D. Không lớp nào
+Đáp án: A. Ghi chú: Mục 5.3.2.
+Câu 168. Cụm WSN có 10 nút, mỗi nút gửi một bản tin 20 byte có nội dung trùng lặp. Nút chủ cụm
+gộp thành một bản tin 20 byte rồi gửi tới sink. So với chuyển tiếp nguyên 200 byte, lượng dữ liệu
+truyền ở chặng này giảm:
+A. 20 byte (10%)
+B. 180 byte (90%)
+C. 100 byte (50%)
+D. Không giảm
+Đáp án: B. Ghi chú: Mục 5.4.3.
+Câu 169. Piconet đã có 1 master và 7 slave hoạt động. Muốn kết nối thêm thiết bị thứ 8 cùng lúc,
+giải pháp đúng là:
+A. Tăng số slave lên 8 trong cùng piconet
+B. Chuyển sang LoRaWAN lớp A
+C. Tắt trải phổ nhảy tần
+D. Thiết lập piconet thứ hai; thiết bị tham gia đồng thời nhiều piconet tạo thành scatternet
+Đáp án: D. Ghi chú: Mục 5.2.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 28
+
+===PAGE===
+
+Chương 6. An ninh trong mạng không dây và di động
+Câu 170. Số giá trị khác nhau của vector khởi tạo IV 24 bit trong WEP là:
+A. 65.536
+B. 16.777.216
+C. 1.048.576
+D. 4.294.967.296
+Đáp án: B. Ghi chú: Mục 6.2. 2²⁴ = 16.777.216 nên IV dễ lặp trên mạng nhiều lưu lượng.
+Câu 171. Quán cà phê muốn tách lưu lượng của khách khỏi mạng quản lý nội bộ. Giải pháp phù
+hợp là:
+A. Dùng chung một SSID, một VLAN
+B. Tắt mã hóa cho thuận tiện
+C. Đặt thiết bị quản lý cùng mạng khách
+D. Dùng VLAN để phân vùng mạng logic
+Đáp án: D. Ghi chú: Mục 6.4.
+Câu 172. Doanh nghiệp muốn xác thực từng nhân viên bằng tài khoản riêng khi vào Wi-Fi. Giải
+pháp là:
+A. WPA2-Personal dùng chung mật khẩu
+B. WEP 64 bit
+C. Ẩn SSID
+D. WPA2/WPA3-Enterprise dùng 802.1X, EAP và máy chủ RADIUS
+Đáp án: D. Ghi chú: Mục 6.4.
+Câu 173. Khi xác thực GSM, SIM nhận số ngẫu nhiên RAND và gửi lại cho mạng giá trị nào để
+mạng so sánh?
+A. Kc
+B. Ki
+C. SRES
+D. IMSI
+Đáp án: C. Ghi chú: Mục 6.3. SRES = A3(Ki, RAND); Kc = A8(Ki, RAND).
+Câu 174. Quản trị viên thấy thiết bị liên tục bị ngắt kết nối và bắt được nhiều khung hủy xác thực
+lạ. Biện pháp kỹ thuật phù hợp là:
+A. Chuyển sang WEP
+B. Tắt mã hóa
+C. Tăng công suất phát AP
+D. Bật bảo vệ khung quản lý (PMF), ưu tiên WPA3
+Đáp án: D. Ghi chú: Mục 6.1 và 6.2.
+Câu 175. Mạng gia đình dùng WPA2-Personal với mật khẩu ngắn, đơn giản. Rủi ro lớn nhất khi kẻ
+tấn công bắt được bản tin bắt tay là:
+A. Bị dò mật khẩu ngoại tuyến; nên dùng mật khẩu mạnh hoặc nâng cấp WPA3-SAE
+B. Mất toàn bộ phổ tần
+C. Bị tấn công vật lý
+D. Không có rủi ro vì dùng AES
+Đáp án: A. Ghi chú: Mục 6.2.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 29
+
+===PAGE===
+
+Chương 7. Các hướng phát triển mới của mạng không dây
+Câu 176. Mục tiêu cách radar xung 15 m. Thời gian trễ khứ hồi (c = 3×10⁸ m/s) là:
+A. 50 ns
+B. 10 ns
+C. 1 µs
+D. 100 ns
+Đáp án: D. Ghi chú: t = 2d/c = 30/(3×10⁸) = 100 ns.
+Câu 177. Hai thiết bị gửi tham số mô hình: w₁ = 2 (100 mẫu), w₂ = 5 (300 mẫu). Máy chủ tổng hợp
+trung bình có trọng số theo số mẫu. Kết quả là:
+A. 3,5
+B. 4,25
+C. 4,0
+D. 2,75
+Đáp án: B. Ghi chú: Mục 7.1.2: (2×100 + 5×300)/400 = 4,25.
+Câu 178. Tín hiệu đi từ trạm mặt đất lên vệ tinh GEO (36.000 km) rồi xuống trạm khác, bỏ qua xử
+lý. Thời gian lan truyền xấp xỉ:
+A. 240 ms
+B. 24 ms
+C. 2,4 ms
+D. 120 µs
+Đáp án: A. Ghi chú: Mục 7.3.1. 72.000 km / 3×10⁵ km/s = 0,24 s.
+Câu 179. Thiết bị ngay dưới HAPS ở độ cao 20 km. Thời gian lan truyền một chiều xấp xỉ:
+A. 6,67 ms
+B. 66,7 µs
+C. 667 µs
+D. 66,7 ms
+Đáp án: B. Ghi chú: Mục 7.3.1. 20.000 m / 3×10⁸ m/s ≈ 66,7 µs.
+Câu 180. Muốn phát hiện nhịp thở của người đang ngủ bằng tín hiệu Wi-Fi, nên dùng thông tin
+nào?
+A. RSS
+B. CSI
+C. Địa chỉ MAC
+D. Độ rộng kênh
+Đáp án: B. Ghi chú: Mục 7.2.1.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 30
+
+===PAGE===
+
+PHẦN IV. MỨC 4 – VẬN DỤNG CAO
+GHI CHÚ BẬC BLOOM – VẬN DỤNG CAO (10%, 20 câu)
+Người học phân tích tình huống phức hợp, tổng hợp nhiều kiến thức, đánh giá phương án và lập luận lựa
+chọn giải pháp tối ưu.
+Từ khóa: đánh giá, phân tích, thiết kế, so sánh phương án, lập luận.
+Chương 1. Tổng quan về mạng không dây và di động
+Câu 181. Một thành phố triển khai 50.000 cảm biến môi trường chạy pin, mỗi thiết bị chỉ gửi gói
+dữ liệu nhỏ, độ trễ không quan trọng. Phân tích nào là đúng nhất?
+A. Thuộc kịch bản URLLC; thách thức chính là độ trễ cực thấp
+B. Thuộc kịch bản eMBB; thách thức chính là tốc độ đỉnh Gbit/s
+C. Không thuộc kịch bản 5G nào vì cảm biến không dùng sóng vô tuyến
+D. Thuộc kịch bản mMTC/massive IoT; thách thức chính là khả năng mở rộng, tiêu thụ năng
+lượng thấp và chi phí thấp
+Đáp án: D. Ghi chú: Mục 1.1.2 và 1.3. Massive IoT đặt ra yêu cầu mở rộng, năng lượng thấp, chi phí thấp.
+Câu 182. Nhận định nào phản ánh đúng nhất mối quan hệ giữa nhu cầu kết nối tăng nhanh và tài
+nguyên phổ tần?
+A. Phổ tần là vô hạn nên chỉ cần tăng số trạm gốc là giải quyết được mọi thách thức
+B. Phổ tần hữu hạn ngày càng khan hiếm nên cần kỹ thuật dùng phổ hiệu quả hơn hoặc khai thác
+băng tần mới, kèm theo đánh đổi về phạm vi phủ sóng ở băng tần cao
+C. Băng tần càng cao thì vừa phủ rộng hơn vừa xuyên vật cản tốt hơn
+D. Nhu cầu kết nối tăng không ảnh hưởng đến việc quy hoạch phổ tần
+Đáp án: B. Ghi chú: Mục 1.3 liên hệ mục 2.2 và 3.4.2: băng tần cao cho tốc độ lớn nhưng phủ ngắn, xuyên
+kém.
+Chương 2. Nguyên lý tầng vật lý trong thông tin vô tuyến
+Câu 183. Trạm gốc cao 40 m, f = 900 MHz, d = 5 km, đô thị, giả thiết a(h_m) = 0. Suy hao theo mô
+hình Hata và nhận xét so với không gian tự do (≈ 105,5 dB) là:
+A. Khoảng 105,5 dB, bằng không gian tự do
+B. Khoảng 98,2 dB, nhỏ hơn không gian tự do
+C. Khoảng 148,7 dB, lớn hơn không gian tự do khoảng 43 dB do tính đến ảnh hưởng của môi
+trường đô thị
+D. Khoảng 148,7 dB, nhỏ hơn không gian tự do khoảng 43 dB
+Đáp án: C. Ghi chú: Mục 2.3.1: 69,55 + 26,16·log900 − 13,82·log40 + [44,9 − 6,55·log40]·log5 ≈ 148,7
+dB.
+Câu 184. Đường truyền có P_t = 40 dBm, G_t = 15 dBi, G_r = 0 dBi, suy hao đường truyền 120
+dB, dự trữ shadowing 10 dB. Độ nhạy máy thu là −90 dBm. Kết luận đúng là:
+A. Công suất thu −65 dBm, vượt độ nhạy 25 dB nên tuyến đạt yêu cầu
+B. Công suất thu −95 dBm, thấp hơn độ nhạy 5 dB nên tuyến không đạt
+C. Công suất thu −75 dBm, vượt độ nhạy 15 dB nên tuyến đạt yêu cầu
+D. Công suất thu −75 dBm, thấp hơn độ nhạy 15 dB nên tuyến không đạt
+Đáp án: C. Ghi chú: Mục 2.4: P_r = 40 + 15 + 0 − 120 − 10 = −75 dBm; −75 − (−90) = 15 dB.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 31
+
+===PAGE===
+
+Câu 185. Hệ thống đơn sóng mang 4 Msym/s truyền trên kênh có độ trải trễ 2 µs. Nhận định nào
+đúng nhất?
+A. Chu kỳ ký hiệu 0,25 µs lớn hơn độ trải trễ nên không có ISI
+B. Chu kỳ ký hiệu 0,25 µs ≪ 2 µs nên ISI nghiêm trọng; OFDM 1024 sóng mang con kéo chu kỳ
+ký hiệu lên khoảng 256 µs ≫ 2 µs nên khắc phục được
+C. OFDM làm tăng tốc độ ký hiệu nên ISI giảm
+D. ISI chỉ phụ thuộc vào công suất phát, không phụ thuộc chu kỳ ký hiệu
+Đáp án: B. Ghi chú: Mục 2.2.3 và 2.5: OFDM chia luồng tốc độ cao thành nhiều luồng con tốc độ thấp.
+Chương 3. WiFi và mạng cục bộ không dây (WLAN)
+Câu 186. Văn phòng dùng băng 2,4 GHz bị nhiễu bởi lò vi sóng và Bluetooth. Phương án chuyển
+sang 5 GHz nên được đánh giá như thế nào?
+A. Giải quyết mọi vấn đề và còn tăng phạm vi phủ sóng
+B. Giảm can nhiễu, có nhiều kênh không chồng lấn hơn, nhưng phạm vi phủ ngắn và xuyên tường
+kém nên có thể phải bổ sung AP
+C. Chỉ làm tăng can nhiễu vì 5 GHz hẹp hơn 2,4 GHz
+D. Không có tác động gì vì hai băng tần giống nhau
+Đáp án: B. Ghi chú: Mục 3.1.2.
+Câu 187. Mạng có nhiều nút ẩn, hai loại khung: 100 byte và 1500 byte. Cấu hình RTS threshold
+nào hợp lý nhất?
+A. Đặt ngưỡng giữa hai kích thước để khung 1500 byte dùng RTS/CTS còn khung 100 byte
+truyền trực tiếp
+B. Tắt RTS/CTS với mọi khung
+C. Bật RTS/CTS cho mọi khung kể cả khung rất nhỏ
+D. Đặt ngưỡng lớn hơn 1500 byte để không khung nào dùng RTS/CTS
+Đáp án: A. Ghi chú: Mục 3.1.3. Va chạm khung lớn tốn kém hơn nhiều so với overhead RTS/CTS.
+Câu 188. Tòa nhà thông minh có: (1) camera 4K mật độ cao trong phòng, (2) cảm biến chạy pin
+cách 800 m ngoài sân, (3) truyền hình ảnh cự ly ngắn ở 60 GHz. Ghép nối đúng nhất là:
+A. (1) Wi-Fi 6/7; (2) HaLow 802.11ah; (3) WiGig
+B. (1) HaLow; (2) WiGig; (3) Wi-Fi 6/7
+C. (1) WiGig; (2) Wi-Fi 6/7; (3) HaLow
+D. (1) White-Fi; (2) WiGig; (3) 802.11b
+Đáp án: A. Ghi chú: Mục 3.3 và 3.4: băng tần càng thấp càng phủ xa nhưng băng thông hẹp; băng tần
+càng cao càng nhanh nhưng phủ ngắn.
+Chương 4. Kiến trúc và công nghệ mạng di động tế bào (2G–5G)
+Câu 189. Nhà mạng chuyển hệ số tái sử dụng từ N = 7 sang N = 4 với 280 kênh. Đánh giá nào đúng
+nhất?
+A. Mỗi ô giảm từ 70 xuống 40 kênh và can nhiễu giảm
+B. Mỗi ô tăng từ 40 lên 70 kênh và can nhiễu giảm
+C. Mỗi ô giữ nguyên 40 kênh, chỉ khoảng cách tái sử dụng thay đổi
+D. Mỗi ô tăng từ 40 lên 70 kênh (tăng 75%) nhưng can nhiễu đồng kênh tăng, cần cân nhắc chất
+lượng dịch vụ
+Đáp án: D. Ghi chú: Mục 4.1.1.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 32
+
+===PAGE===
+
+Câu 190. Thuê bao GSM đang rảnh di chuyển sang vùng định vị thuộc MSC/VLR khác rồi nhận
+cuộc gọi đến. Trình tự đúng là:
+A. Cập nhật vị trí tại VLR mới, đồng bộ vị trí với HLR; khi có cuộc gọi, mạng truy vấn HLR xác
+định MSC/VLR hiện tại rồi tìm gọi
+B. Mạng tìm gọi ngay ở vùng cũ; không cần cập nhật vị trí
+C. Chỉ VLR cũ cập nhật, HLR không bao giờ được thông báo
+D. Thiết bị tự chuyển sang 3G rồi mới cập nhật vị trí
+Đáp án: A. Ghi chú: Mục 4.2.2.
+Câu 191. Hai thiết bị cách trạm CDMA lần lượt 100 m và 2 km cùng phát công suất như nhau trên
+cùng tần số. Hiện tượng và giải pháp đúng là:
+A. Hiện tượng Doppler; dùng bậc điều chế cao hơn
+B. Hiện tượng gần – xa; tăng công suất thiết bị ở gần
+C. Hiện tượng gần – xa; dùng điều khiển công suất vòng kín nhanh để cân bằng công suất thu tại
+trạm
+D. Hiện tượng nhiễu liên ký hiệu; dùng thêm mã Hamming
+Đáp án: C. Ghi chú: Mục 4.3.3.
+Câu 192. Nhà máy thông minh cần điều khiển robot với độ trễ cực thấp, độ tin cậy cực cao, xử lý
+dữ liệu ngay tại nhà máy và dành riêng tài nguyên cho ứng dụng này. Tổ hợp phù hợp nhất là:
+A. eMBB + vệ tinh GEO + FDMA
+B. URLLC + MEC + network slicing
+C. mMTC + LoRaWAN lớp A + SF12
+D. WPAN + Bluetooth Classic + piconet
+Đáp án: B. Ghi chú: Mục 4.5.
+Chương 5. Internet vạn vật và các công nghệ kết nối
+Câu 193. Giám sát nông nghiệp: cảm biến cách gateway khoảng 15 km, chạy pin nhiều năm, gửi
+vài chục byte mỗi giờ, không cần nhận lệnh tức thời. Phương án phù hợp nhất là:
+A. Bluetooth Classic
+B. Wi-Fi 802.11ac
+C. WiGig 802.11ad
+D. LoRaWAN lớp A với SF cao
+Đáp án: D. Ghi chú: Mục 5.3: LoRa phủ xa, năng lượng thấp; lớp A tiết kiệm năng lượng nhất.
+Câu 194. Để kéo dài tuổi thọ WSN, phương án nào hiệu quả nhất?
+A. Cố định một nút chủ cụm và không tổng hợp dữ liệu
+B. Luân phiên nút chủ cụm kết hợp tổng hợp dữ liệu tại nút chủ cụm
+C. Tăng công suất phát của mọi nút
+D. Để mọi nút gửi dữ liệu trực tiếp về sink ở xa
+Đáp án: B. Ghi chú: Mục 5.4.3.
+Câu 195. Hàng nghìn thiết bị LoRa đều đặt SF12 để chắc chắn phủ sóng, dù nhiều thiết bị ở rất gần
+gateway. Đánh giá đúng là:
+A. Tối ưu vì SF12 luôn tiết kiệm pin nhất
+B. Tối ưu vì SF12 cho tốc độ cao nhất
+C. Không ảnh hưởng gì vì SF không liên quan thời gian phát
+D. Không tối ưu: thời gian phát dài, tốc độ thấp, tốn pin và dễ chiếm kênh; thiết bị gần nên dùng
+SF thấp hơn
+Đáp án: D. Ghi chú: Mục 5.3.1.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 33
+
+===PAGE===
+
+Chương 6. An ninh trong mạng không dây và di động
+Câu 196. Trường học cần Wi-Fi cho giáo viên và cho khách. Thiết kế nào hợp lý nhất theo phòng
+thủ theo chiều sâu?
+A. Một SSID chung WPA2-Personal cho tất cả
+B. SSID giáo viên và khách cùng VLAN, không giám sát
+C. SSID giáo viên dùng WPA3-Enterprise (802.1X/RADIUS); SSID khách tách VLAN; bật PMF
+và giám sát bằng WIDS
+D. Ẩn SSID là đủ, không cần mã hóa
+Đáp án: C. Ghi chú: Mục 6.2 và 6.4.
+Câu 197. Chuỗi tấn công WPA2-Personal gồm: hủy xác thực ép thiết bị kết nối lại → bắt bản tin
+bắt tay → dò từ điển ngoại tuyến. Biện pháp cắt được nhiều khâu nhất là:
+A. Nâng cấp WPA3 (SAE chống dò ngoại tuyến, PMF chống hủy xác thực giả)
+B. Ẩn SSID
+C. Giảm công suất phát
+D. Đổi sang băng 2,4 GHz
+Đáp án: A. Ghi chú: Mục 6.2.
+Câu 198. Đánh giá nào đúng nhất về tiến hóa bảo mật định danh qua các thế hệ?
+A. GSM xác thực hai chiều; 5G gửi IMSI thô
+B. UMTS xác thực một chiều; GSM hai chiều
+C. GSM xác thực một chiều nên có trạm gốc giả; UMTS thêm AKA hai chiều nhưng IMSI vẫn có
+thể lộ ở một số tình huống; 5G ẩn danh bằng SUCI
+D. Mọi thế hệ đều bảo vệ IMSI tuyệt đối
+Đáp án: C. Ghi chú: Mục 6.3.
+Chương 7. Các hướng phát triển mới của mạng không dây
+Câu 199. Ba bệnh viện không được chia sẻ dữ liệu bệnh nhân nhưng muốn xây mô hình AI chung;
+một bệnh viện có rất ít dữ liệu. Giải pháp hợp lý nhất là:
+A. Gộp toàn bộ dữ liệu thô về một máy chủ
+B. Mỗi bệnh viện huấn luyện riêng, không hợp tác
+C. Dùng radar xung để thay mô hình
+D. Học liên kết để huấn luyện chung, kết hợp học chuyển giao cho cơ sở ít dữ liệu
+Đáp án: D. Ghi chú: Mục 7.1.2.
+Câu 200. Cần phủ sóng tạm thời cho vùng rộng sau thiên tai trong nhiều ngày, triển khai nhanh,
+không muốn độ trễ lớn như GEO. Phương án phù hợp nhất là:
+A. HAPS ở tầng bình lưu
+B. UAV chạy pin chỉ bay vài chục phút
+C. Vệ tinh GEO
+D. Trạm femtocell trong nhà
+Đáp án: A. Ghi chú: Mục 7.3.
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 34
+
+===PAGE===
+
+BẢNG TỔNG HỢP ĐÁP ÁN
+Phần I. NHẬN BIẾT (câu 1 – 80)
+1.C 2.D 3.D 4.B 5.A 6.D 7.A 8.A 9.B 10.A
+11.D 12.C 13.C 14.A 15.B 16.B 17.C 18.B 19.A 20.D
+21.A 22.A 23.B 24.D 25.C 26.A 27.B 28.D 29.D 30.A
+31.C 32.A 33.B 34.B 35.A 36.D 37.D 38.A 39.B 40.C
+41.C 42.B 43.A 44.C 45.D 46.C 47.A 48.A 49.B 50.D
+51.C 52.C 53.B 54.B 55.D 56.B 57.C 58.A 59.D 60.D
+61.A 62.D 63.A 64.D 65.C 66.D 67.B 68.B 69.C 70.C
+71.D 72.C 73.D 74.C 75.A 76.C 77.B 78.B 79.C 80.B
+Phần II. THÔNG HIỂU (câu 81 – 140)
+81.A 82.D 83.D 84.A 85.A 86.D 87.C 88.B 89.D 90.B
+91.A 92.B 93.C 94.A 95.D 96.C 97.C 98.B 99.D 100.D
+101.C 102.B 103.A 104.D 105.B 106.C 107.C 108.B 109.D 110.D
+111.C 112.A 113.A 114.D 115.A 116.B 117.B 118.A 119.A 120.D
+121.B 122.C 123.D 124.A 125.B 126.D 127.C 128.D 129.C 130.B
+131.C 132.A 133.B 134.C 135.C 136.B 137.A 138.A 139.C 140.B
+Phần III. VẬN DỤNG (câu 141 – 180)
+141.D 142.C 143.A 144.B 145.D 146.B 147.A 148.C 149.B 150.A
+151.C 152.B 153.C 154.A 155.D 156.B 157.C 158.A 159.A 160.D
+161.C 162.A 163.C 164.D 165.C 166.C 167.A 168.B 169.D 170.B
+171.D 172.D 173.C 174.D 175.A 176.D 177.B 178.A 179.B 180.B
+Phần IV. VẬN DỤNG CAO (câu 181 – 200)
+181.D 182.B 183.C 184.C 185.B 186.B 187.A 188.A 189.D 190.A
+191.C 192.B 193.D 194.B 195.D 196.C 197.A 198.C 199.D 200.A
+Ngân hàng câu hỏi trắc nghiệm Mạng không dây – Trang 35
